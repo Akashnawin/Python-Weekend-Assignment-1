@@ -1,0 +1,10 @@
+Alice 96
+Bob 85
+Charlie 92
+David 77
+Eve 82
+Frank 68
+Grace 99
+Hannah 90
+Ivan 93
+Judy 75

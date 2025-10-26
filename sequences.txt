@@ -1,0 +1,15 @@
+# ctemps
+100
+120
+137
+77
+48
+
+# fruits
+DragonFruit
+PassionFruit 
+ButterFruit
+ Apple
+ Banana
+CustardApple 
+ Fig
